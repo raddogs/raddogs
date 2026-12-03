@@ -15,7 +15,7 @@ what a bunch of fools we are, honestly
 </p>
 
 <p align="center">
-  <a href="https://fluffle.cc/sdsc">fluffle</a>　　
+  <a href="https://fluffle.cc/minou">fluffle</a>　　
   <a href="https://pronouns.cc/@aoyagitoya">prns.cc</a>　　
   <a href="https://fluffle.cc/彰冬">pt info</a>
 </p>
