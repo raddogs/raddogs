@@ -1,13 +1,14 @@
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=demonofIight&style=plastic&color=000000&label=citizens" alt="profile view counter">
+<img src="https://komarev.com/ghpvc/?username=demonofIight&style=plastic&color=000000&label=defendants" alt="profile view counter">
 </p>
 
 <p align="center">
-  <img width="540" height="275" alt="tumblr_944660b57343c796a94a00811cd3c02a_5c27092b_540" src="https://github.com/user-attachments/assets/e10401bd-1948-4d88-9d37-45ccb742e97c" />
+  <img width="520" height="405"
+src="https://file.garden/azDE6XtDdLGLbzcx/fec9bf04f8b9a881a92562797f2444d6.jpg" />
 </p>
 
 <p align="center">
-what a bunch of fools we are, honestly
+just so we're clear, searching through trash isn't my hobby of mine, okay?
 </p>
 
 <p align="center">
