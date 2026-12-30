@@ -8,13 +8,16 @@ src="https://file.garden/azDE6XtDdLGLbzcx/fec9bf04f8b9a881a92562797f2444d6.jpg" 
 </p>
 
 <p align="center">
-just so we're clear, searching through trash isn't my hobby of mine, okay?
+"just so we're clear, searching through trash isn't my hobby of mine, okay?"
+</p>
+
+<p align="center">
+ok so fluffle just killed kanji urls so my pt info is dead gone ill be remaking it soon ok?
 </p>
 
 <p align="center">
   <a href="https://fluffle.cc/minou">fluffle</a>　　
   <a href="https://prns.cc/opnxg">prns.cc</a>　　
-  <a href="https://fluffle.cc/彰冬">pt info</a>
 </p>
 <p align="center">
   <a href="https://raddogs.atabook.org/">新book</a>　　
